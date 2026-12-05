@@ -12,7 +12,6 @@ Computer Science graduate with project-based experience in Python, SQL, Azure AI
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/sahithchowdary-/)
-- [GitHub](https://github.com/Sahith53)
 
 ---
 
