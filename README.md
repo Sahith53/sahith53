@@ -9,28 +9,6 @@ Computer Science graduate with project-based experience in Python, SQL, Azure AI
 - Open to **entry-level software engineering and backend development opportunities**
 - Based in India
 
-## Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Languages | Python, SQL, JavaScript, TypeScript |
-| AI & OCR | Azure AI Document Intelligence, OpenAI API, Tesseract OCR |
-| Backend | FastAPI, REST APIs |
-| Databases | PostgreSQL, SQLite |
-| Document Processing | PDF Processing, JSON, CSV, Excel, Pydantic |
-| Tools & Concepts | Git, Postman, Data Validation, Confidence Scoring, Audit Logging, Error Handling |
-
-## Education
-
-**B.Tech — Computer Science and Engineering**  
-Lovely Professional University, India | Aug 2022 – May 2026  
-CGPA: 7.2/10
-
-## Certifications
-
-**Software Testing and Automation Specialization**  
-University of Minnesota — Coursera | April 2026
-
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/sahithchowdary-/)
